@@ -7,7 +7,7 @@ Build a React To-Do List application with the following functionality:
 3. Display the list of to-do items.
 4. Mark a to-do item as completed.
 5. Filter the list to show All, Active, or Completed to-dos
-6. _Bonus:_ Edit an existing to-do item.
+6. Edit an existing to-do item.
 
 # State Management
 
@@ -29,7 +29,7 @@ The state should include an array of to-do objects where each object has the fol
 - deleteTodo(): Deletes a specific to-do item by ID.
 - toggleTodo(): Toggles the completion status of a specific to-do item.
 - filterTodos(): Filters the to-do list based on the selected filter (All, Active, or Completed).
-- _Bonus_ editTodo(): Edits the text of an existing to-do item.
+- editTodo(): Edits the text of an existing to-do item.
 
 # Example of what the UI could look like
 
